@@ -1,0 +1,1 @@
+A single packet that carries a tiny patch for every router it passes — the network upgrades itself one hop at a time.
